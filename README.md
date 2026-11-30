@@ -142,7 +142,7 @@ CI запускает тесты с `-race` на PostgreSQL 14, 16, 17 (service 
 gh attestation verify pgjq-v0.1.0-linux-amd64.tar.gz --repo Oleg4311/pg-job-queue
 ```
 
-Лицензия: MIT. Сделано с помощью Claude.
+Лицензия: MIT.
 
 ---
 
@@ -163,4 +163,4 @@ export DATABASE_URL="postgres://postgres:postgres@127.0.0.1:5432/postgres?sslmod
 pgjq migrate && pgjq enqueue --kind echo --payload '{"hi":1}' && pgjq work
 ```
 
-Release artifacts carry SHA-256 sums and build provenance (`gh attestation verify`). MIT licensed. Built with Claude.
+Release artifacts carry SHA-256 sums and build provenance (`gh attestation verify`). MIT licensed.
